@@ -1,6 +1,6 @@
-# DSA-Basic-Advance
+# code-to-complexity
 
-[![Python Checks](https://github.com/molecule-rhythm/DSA-Basic-Advance/actions/workflows/python-checks.yml/badge.svg)](https://github.com/molecule-rhythm/DSA-Basic-Advance/actions/workflows/python-checks.yml)
+[![Python Checks](https://github.com/molecule-rhythm/code-to-complexity/actions/workflows/python-checks.yml/badge.svg)](https://github.com/molecule-rhythm/code-to-complexity/actions/workflows/python-checks.yml)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Status: Active](https://img.shields.io/badge/Status-Learning%20Daily-orange)
@@ -19,7 +19,7 @@ A clean, structured **Python** repository for mastering Data Structures and Algo
 ## Repository Structure
 
 ```text
-DSA-Basic-Advance/
+code-to-complexity/
 ├── .github/
 │   ├── workflows/python-checks.yml   # Automated CI that runs every Python script
 │   └── pull_request_template.md      # PR checklist for daily & topic commits
@@ -88,8 +88,8 @@ DSA-Basic-Advance/
 Requires **Python 3.10+**. Clone the repo and run any file directly:
 
 ```bash
-git clone https://github.com/molecule-rhythm/DSA-Basic-Advance.git
-cd DSA-Basic-Advance
+git clone https://github.com/molecule-rhythm/code-to-complexity.git
+cd code-to-complexity
 
 python 07_linked_lists/singly_linked_list.py
 python 07_linked_lists/detect_cycle.py

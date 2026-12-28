@@ -1,6 +1,6 @@
 # Contributing Guidelines
 
-Thanks for keeping **DSA-Basic-Advance** clean and easy to learn from!
+Thanks for keeping **code-to-complexity** clean and easy to learn from!
 
 ## Adding a Topic Solution
 1. Place the file inside the matching numbered folder (`01_big_o_notation/` through `15_dynamic_programming/`).
