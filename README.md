@@ -1,77 +1,113 @@
 # DSA-Basic-Advance
 
-A structured **Python** repository for learning Data Structures and Algorithms from basics to advanced, organized around **The Complete Data Structures and Algorithms Course in Python** (Udemy — Elshad Karimov).
+[![Python Checks](https://github.com/molecule-rhythm/DSA-Basic-Advance/actions/workflows/python-checks.yml/badge.svg)](https://github.com/molecule-rhythm/DSA-Basic-Advance/actions/workflows/python-checks.yml)
+![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Status: Active](https://img.shields.io/badge/Status-Learning%20Daily-orange)
 
-## Purpose
-- Build strong fundamentals by implementing core data structures and algorithms from scratch in Python.
-- Keep solutions clean, documented with time/space complexity, and verified with simple assertions.
-- Practice consistently with at least one problem a day inside [`daily_practice/`](daily_practice/).
+A clean, structured **Python** repository for mastering Data Structures and Algorithms from fundamentals to advanced interview prep, following [**The Complete Data Structures and Algorithms Course in Python**](https://www.udemy.com/course/data-structures-and-algorithms-bootcamp-in-python/) (Udemy — Elshad Karimov).
+
+---
+
+## Goals
+- Implement core data structures and algorithms from scratch in clean, readable Python.
+- Document every file with a **plain-English explanation**, **worked example**, **Time & Space complexity**, and `assert` checks.
+- Stay consistent with **at least one problem per day** inside [`daily_practice/`](daily_practice/).
+
+---
 
 ## Repository Structure
 
 ```text
 DSA-Basic-Advance/
-├── 01_big_o_notation/          # Time & space complexity analysis
-├── 02_recursion/               # Call stack, base/recursive cases, interview problems
-├── 03_arrays/                  # 1D/2D arrays, Python lists, matrix problems
-├── 04_dictionaries/            # Hash maps in Python & dictionary problems
-├── 05_tuples_and_sets/         # Immutability, set operations & problems
-├── 06_oop_concepts/            # Python classes & OOP for building data structures
-├── 07_linked_lists/            # Singly, circular, doubly linked lists & problems
-├── 08_stacks_and_queues/       # Stack, queue, circular queue, deque & problems
-├── 09_trees/                   # Binary tree, BST, AVL, Binary Heap, Trie
-├── 10_hashing/                 # Hash functions & collision resolution
-├── 11_sorting_and_searching/   # Sorting algorithms, linear & binary search
-├── 12_graphs/                  # BFS, DFS, shortest paths, topological sort, MST
-├── 13_greedy_algorithms/       # Activity selection, coin change, fractional knapsack
-├── 14_divide_and_conquer/      # Divide & conquer problem patterns
-├── 15_dynamic_programming/     # Memoization, tabulation, classic & hard DP
-└── daily_practice/             # 1+ DSA problem per day (easy -> hard)
+├── .github/
+│   ├── workflows/python-checks.yml   # Automated CI that runs every Python script
+│   └── pull_request_template.md      # PR checklist for daily & topic commits
+├── 01_big_o_notation/                # Time & space complexity analysis
+├── 02_recursion/                     # Call stack, base cases, interview problems
+├── 03_arrays/                        # 1D/2D arrays, Python lists, matrix problems
+├── 04_dictionaries/                  # Hash maps in Python & dictionary problems
+├── 05_tuples_and_sets/               # Immutability, set operations & problems
+├── 06_oop_concepts/                  # Classes & OOP for building data structures
+├── 07_linked_lists/                  # Singly, circular, doubly linked lists
+├── 08_stacks_and_queues/             # Stack, queue, circular queue, deque
+├── 09_trees/                         # Binary tree, BST, AVL, Heap, Trie
+├── 10_hashing/                       # Hash functions & collision resolution
+├── 11_sorting_and_searching/         # Sorting algorithms, linear & binary search
+├── 12_graphs/                        # BFS, DFS, shortest paths, topo sort, MST
+├── 13_greedy_algorithms/             # Activity selection, coin change, knapsack
+├── 14_divide_and_conquer/            # Divide & conquer problem patterns
+├── 15_dynamic_programming/           # Memoization, tabulation, classic & hard DP
+├── daily_practice/                   # 1+ DSA problem per day (Easy -> Hard)
+├── CONTRIBUTING.md                   # Contribution & PR conventions
+└── LICENSE                           # MIT License
 ```
 
-> **Note on ordering:** `01_big_o_notation` is placed before `02_recursion` so every solution from the start can be analyzed for time and space complexity.
+> **Ordering note:** `01_big_o_notation` comes before `02_recursion` so every solution can be analyzed for complexity from day one.
 
-## Progress Tracker
+---
 
-| # | Topic | Status | Files |
+## Course Progress
+
+| # | Topic | Status | Key Files |
 | --- | --- | --- | --- |
-| 01 | Big O Notation | ⏳ Not started | — |
-| 02 | Recursion | ⏳ Not started | — |
-| 03 | Arrays & Python Lists | ⏳ Not started | — |
-| 04 | Dictionaries | ⏳ Not started | — |
-| 05 | Tuples & Sets | ⏳ Not started | — |
-| 06 | OOP Concepts | 🟡 In progress | `oop_basics.py` |
-| 07 | Linked Lists | 🟡 In progress | `singly_linked_list.py`, `detect_cycle.py`, `find_middle_node.py`, `kth_from_end.py` |
-| 08 | Stacks & Queues | ⏳ Not started | — |
-| 09 | Trees (BT, BST, AVL, Heap, Trie) | ⏳ Not started | — |
-| 10 | Hashing & Hash Tables | ⏳ Not started | — |
-| 11 | Sorting & Searching | ⏳ Not started | — |
-| 12 | Graphs | ⏳ Not started | — |
-| 13 | Greedy Algorithms | ⏳ Not started | — |
-| 14 | Divide & Conquer | ⏳ Not started | — |
-| 15 | Dynamic Programming | ⏳ Not started | — |
-| — | Daily Practice | 🟡 Active | `day_001_two_sum.py` |
+| 01 | [Big O Notation](01_big_o_notation/) | ⏳ Not started | — |
+| 02 | [Recursion](02_recursion/) | ⏳ Not started | — |
+| 03 | [Arrays & Python Lists](03_arrays/) | ⏳ Not started | — |
+| 04 | [Dictionaries](04_dictionaries/) | ⏳ Not started | — |
+| 05 | [Tuples & Sets](05_tuples_and_sets/) | ⏳ Not started | — |
+| 06 | [OOP Concepts](06_oop_concepts/) | 🟡 In progress | [`oop_basics.py`](06_oop_concepts/oop_basics.py) |
+| 07 | [Linked Lists](07_linked_lists/) | 🟡 In progress | [`singly_linked_list.py`](07_linked_lists/singly_linked_list.py), [`detect_cycle.py`](07_linked_lists/detect_cycle.py), [`find_middle_node.py`](07_linked_lists/find_middle_node.py), [`kth_from_end.py`](07_linked_lists/kth_from_end.py) |
+| 08 | [Stacks & Queues](08_stacks_and_queues/) | ⏳ Not started | — |
+| 09 | [Trees](09_trees/) | ⏳ Not started | — |
+| 10 | [Hashing & Hash Tables](10_hashing/) | ⏳ Not started | — |
+| 11 | [Sorting & Searching](11_sorting_and_searching/) | ⏳ Not started | — |
+| 12 | [Graphs](12_graphs/) | ⏳ Not started | — |
+| 13 | [Greedy Algorithms](13_greedy_algorithms/) | ⏳ Not started | — |
+| 14 | [Divide & Conquer](14_divide_and_conquer/) | ⏳ Not started | — |
+| 15 | [Dynamic Programming](15_dynamic_programming/) | ⏳ Not started | — |
+| — | [Daily Practice](daily_practice/) | 🟢 Active (Day 001) | [`day_001_two_sum.py`](daily_practice/day_001_two_sum.py) |
 
-## How to Run Any File
+---
 
-Requires **Python 3.10+**. Run any script directly from the repository root:
+## Big O Quick Reference
+
+| Complexity | Name | Example |
+| --- | --- | --- |
+| `O(1)` | Constant | Array index access, dict lookup, linked list prepend |
+| `O(log n)` | Logarithmic | Binary search |
+| `O(n)` | Linear | Single loop traversal, Floyd's cycle detection |
+| `O(n log n)` | Linearithmic | Merge sort, Timsort (`list.sort()`) |
+| `O(n²)` | Quadratic | Nested loops over the same list |
+| `O(2ⁿ)` | Exponential | Naive recursive Fibonacci |
+
+---
+
+## Getting Started
+
+Requires **Python 3.10+**. Clone the repo and run any file directly:
 
 ```bash
+git clone https://github.com/molecule-rhythm/DSA-Basic-Advance.git
+cd DSA-Basic-Advance
+
 python 07_linked_lists/singly_linked_list.py
 python 07_linked_lists/detect_cycle.py
 python daily_practice/day_001_two_sum.py
 ```
 
-## Daily Practice Workflow
-- Add at least one problem each day inside [`daily_practice/`](daily_practice/) using the format `day_XXX_problem_name.py`.
-- Include:
-  1. Simple explanation of the concept/approach
-  2. Worked example
-  3. Clean Python solution
-  4. Time and space complexity
-  5. Assertions inside `if __name__ == "__main__":`
-  6. One follow-up practice question
-- Update the log table in [`daily_practice/README.md`](daily_practice/README.md).
+Every pull request automatically runs **Python Checks** (`.github/workflows/python-checks.yml`) to verify all scripts pass.
 
-## Course Reference
-- [The Complete Data Structures and Algorithms Course in Python (Udemy)](https://www.udemy.com/course/data-structures-and-algorithms-bootcamp-in-python/)
+---
+
+## Daily Practice
+
+- Tracked in [`daily_practice/README.md`](daily_practice/README.md).
+- Latest: **Day 001** — [`day_001_two_sum.py`](daily_practice/day_001_two_sum.py) *(Easy · Arrays & Dictionaries · `O(n)` time / `O(n)` space)*.
+
+---
+
+## Contributing & License
+
+- See [`CONTRIBUTING.md`](CONTRIBUTING.md) for file structure, naming, and PR conventions.
+- Released under the [MIT License](LICENSE).

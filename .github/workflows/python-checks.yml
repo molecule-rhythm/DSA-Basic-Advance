@@ -1,0 +1,40 @@
+name: Python Checks
+
+on:
+  push:
+    branches:
+      - main
+      - chore/reorganize-by-course
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Run all Python scripts and assertions
+        run: |
+          python -c '
+          import pathlib, subprocess, sys
+          files = sorted(
+              p for p in pathlib.Path(".").rglob("*.py")
+              if not any(part.startswith(".") for part in p.parts)
+          )
+          print(f"Found {len(files)} Python file(s).")
+          for f in files:
+              print(f"=== Running {f} ===")
+              result = subprocess.run([sys.executable, str(f)])
+              if result.returncode != 0:
+                  sys.exit(result.returncode)
+          print("All checks passed!")
+          '
