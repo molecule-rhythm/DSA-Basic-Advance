@@ -53,7 +53,7 @@ code-to-complexity/
 | --- | --- | --- | --- |
 | 01 | [Big O Notation](01_big_o_notation/) | ⏳ Not started | — |
 | 02 | [Recursion](02_recursion/) | ⏳ Not started | — |
-| 03 | [Arrays & Python Lists](03_arrays/) | ⏳ Not started | — |
+| 03 | [Arrays & Python Lists](03_arrays/) | 🟡 In progress | [empty_array.py](03_arrays/empty_array.py), [	raversal_operation.py](03_arrays/traversal_operation.py) |
 | 04 | [Dictionaries](04_dictionaries/) | ⏳ Not started | — |
 | 05 | [Tuples & Sets](05_tuples_and_sets/) | ⏳ Not started | — |
 | 06 | [OOP Concepts](06_oop_concepts/) | 🟡 In progress | [`oop_basics.py`](06_oop_concepts/oop_basics.py) |
