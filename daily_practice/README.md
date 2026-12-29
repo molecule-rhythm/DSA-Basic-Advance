@@ -14,6 +14,7 @@ day_002_valid_palindrome.py
 | Day | Date | Problem | Topic | Difficulty | File | Time | Space |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 001 | 2026-12-28 | Two Sum | Arrays / Hashing | Easy | `day_001_two_sum.py` | O(n) | O(n) |
+| 002 | 2026-12-29 | Remove Element (LC 27) | Arrays & Lists / Two Pointers | Easy | `day_002_remove_element.py` | O(n) | O(1) |
 
 ## File Template
 Every daily file should include:

@@ -66,7 +66,7 @@ code-to-complexity/
 | 13 | [Greedy Algorithms](13_greedy_algorithms/) | ⏳ Not started | — |
 | 14 | [Divide & Conquer](14_divide_and_conquer/) | ⏳ Not started | — |
 | 15 | [Dynamic Programming](15_dynamic_programming/) | ⏳ Not started | — |
-| — | [Daily Practice](daily_practice/) | 🟢 Active (Day 001) | [`day_001_two_sum.py`](daily_practice/day_001_two_sum.py) |
+| — | [Daily Practice](daily_practice/) | 🟢 Active (Day 002) | [`day_001_two_sum.py`](daily_practice/day_001_two_sum.py), [`day_002_remove_element.py`](daily_practice/day_002_remove_element.py) |
 
 ---
 
@@ -103,7 +103,7 @@ Every pull request automatically runs **Python Checks** (`.github/workflows/pyth
 ## Daily Practice
 
 - Tracked in [`daily_practice/README.md`](daily_practice/README.md).
-- Latest: **Day 001** — [`day_001_two_sum.py`](daily_practice/day_001_two_sum.py) *(Easy · Arrays & Dictionaries · `O(n)` time / `O(n)` space)*.
+- Latest: **Day 002** — [`day_002_remove_element.py`](daily_practice/day_002_remove_element.py) *(Easy · Arrays & Lists / Two Pointers · `O(n)` time / `O(1)` space)*.
 
 ---
 
