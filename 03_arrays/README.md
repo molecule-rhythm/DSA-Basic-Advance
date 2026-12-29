@@ -10,12 +10,13 @@ An **array** stores elements of the same type side by side in memory, giving `O(
 - [ ] Python lists (slicing, methods, list comprehensions, time complexities)
 - [ ] Practice problems: average temperature, missing number, pairs / Two Sum, max product, duplicates, rotate matrix
 
-## Files
-| File | Topic | Time | Space |
+## Files & Subfolders
+| Path | Topic | Time | Space |
 | --- | --- | --- | --- |
 | [`empty_array.py`](empty_array.py) | Creating empty/filled NumPy arrays, `np.insert`, `np.append` | O(1)–O(n) | O(1)–O(n) |
 | [`traversal_operation.py`](traversal_operation.py) | Visiting every element (by value, index, `enumerate`) | O(n) | O(1) |
 | [`array_condition.py`](array_condition.py) | 1D & 2D array access, search, delete, reverse, traversal | O(1)–O(r × c) | O(1)–O(r × c) |
+| [`list/`](list/) | Python lists checklist, methods, slicing & complexities | — | — |
 
 ## Next Practice Question
 1. Start **Python Lists** — try slicing, list comprehensions, and comparing `list` vs `array.array` vs `np.array`.
