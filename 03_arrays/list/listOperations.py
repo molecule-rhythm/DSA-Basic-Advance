@@ -193,11 +193,28 @@ print("split:", parts, "| join:", " ".join(parts))
 # ============================================================================
 # 9. List Comprehensions (clean Python shortcut for loops)
 # ============================================================================
+# Formula: [WHAT_TO_PUT for ITEM in LIST if CONDITION]
+# Tip: Python checks the `if` filter FIRST, then transforms passing items.
+# Time: O(n) | Space: O(n) (same as a normal `for` loop + .append())
 
 base = [1, 2, 3, 4, 5]
 squares = [x * x for x in base]            # [1, 4, 9, 16, 25]
 evens = [x for x in base if x % 2 == 0]    # [2, 4]
+
+# Filter FIRST (x > 2 keeps 3, 4, 5), THEN double -> [6, 8, 10]
+# Same as:
+#   doubled = []
+#   for x in base:
+#       if x > 2:
+#           doubled.append(x * 2)
+doubled = [x * 2 for x in base if x > 2]   # [6, 8, 10]
+
+# Another filter + transform example
+sample = [10, 5, 20, 3]
+plus_one = [x + 1 for x in sample if x >= 10]  # [11, 21]
+
 print("\nsquares:", squares, "| evens:", evens)
+print("doubled (x > 2):", doubled, "| plus_one (x >= 10):", plus_one)
 
 
 # ============================================================================
@@ -231,6 +248,8 @@ if __name__ == "__main__":
     assert parts == ["spam", "spam", "eggs"]
     assert squares == [1, 4, 9, 16, 25]
     assert evens == [2, 4]
+    assert doubled == [6, 8, 10]
+    assert plus_one == [11, 21]
     assert original == [1, 2, 3, 99]
     assert independent_copy == [1, 2, 3]
     print("All listOperations checks passed!")
